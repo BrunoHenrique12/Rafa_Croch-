@@ -314,6 +314,8 @@ section{
 
 .logo img{
 
+    width: 150px;
+
     height: 70px;
 
     transition:.35s;
